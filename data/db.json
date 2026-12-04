@@ -1,15 +1,9 @@
 {
   "users": [],
   "articles": [
-    {
-      "id": "welcome-1",
-      "title": "أهلاً بكم في KoraNKM",
-      "summary": "منصة عربية لمتابعة أخبار كرة القدم والمباريات المباشرة.",
-      "category": "عام",
-      "author": "الإدارة",
-      "createdAt": "2026-12-04T00:00:00.000Z"
-    }
+    {"id":"welcome-1","title":"أهلاً بكم في KoraNKM","summary":"منصة عربية لمتابعة أخبار كرة القدم والمباريات.","category":"أخبار الكرة","author":"فريق KoraNKM","createdAt":"2026-12-04T00:00:00.000Z"}
   ],
   "revisions": [],
-  "developmentTasks": []
+  "developmentTasks": [],
+  "audit": []
 }
